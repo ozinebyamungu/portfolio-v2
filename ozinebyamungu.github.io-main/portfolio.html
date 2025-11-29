@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ozine Byamungu | Business Analyst & IT Professional</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1e40af;
+            --secondary: #0ea5e9;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --gray: #64748b;
+            --accent: #06b6d4;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background: var(--light);
+        }
+
+        /* Navigation */
+        nav {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        nav .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            animation: fadeInUp 0.8s;
+        }
+
+        .hero .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            opacity: 0.95;
+        }
+
+        .hero .tagline {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 0.8rem 2rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: white;
+            color: var(--primary);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Section */
+        section {
+            padding: 4rem 2rem;
+        }
+
+        section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+            text-align: center;
+        }
+
+        section .section-subtitle {
+            text-align: center;
+            color: var(--gray);
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+
+        /* About */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .profile-img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .about-text p {
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .skill-category {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .skill-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+        }
+
+        .skill-category h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .skill-category ul {
+            list-style: none;
+        }
+
+        .skill-category li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .skill-category li:last-child {
+            border-bottom: none;
+        }
+
+        /* Projects */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .project-img {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+
+        .project-content {
+            padding: 1.5rem;
+        }
+
+        .project-content h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .tag {
+            background: var(--light);
+            color: var(--primary);
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        /* Experience */
+        .timeline {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            padding-left: 3rem;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: var(--primary);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 3rem;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -3.8rem;
+            top: 2rem;
+            width: 15px;
+            height: 15px;
+            background: var(--primary);
+            border-radius: 50%;
+            border: 3px solid white;
+        }
+
+        .timeline-item h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-item .date {
+            color: var(--gray);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-item ul {
+            margin-left: 1.5rem;
+        }
+
+        .timeline-item li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Contact */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .contact-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .contact-card a {
+            color: var(--dark);
+            text-decoration: none;
+        }
+
+        .contact-card a:hover {
+            color: var(--primary);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.2rem;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .profile-img {
+                margin: 0 auto;
+            }
+
+            .timeline {
+                padding-left: 2rem;
+            }
+
+            .timeline-item::before {
+                left: -2.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">OB</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Ozine Byamungu</h1>
+        <p class="subtitle">Business Analyst | Data Analyst | IT Professional</p>
+        <p class="tagline">Bridging Technology & Business Operations • Driving Data-Driven Solutions</p>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p class="section-subtitle">Passionate about leveraging technology to solve business challenges</p>
+            <div class="about-content">
+                <div>
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Crect fill='%232563eb' width='300' height='300'/%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='white' font-size='48' font-family='Arial'%3EOB%3C/text%3E%3C/svg%3E" alt="Ozine Byamungu" class="profile-img">
+                </div>
+                <div class="about-text">
+                    <p>I am an IT professional with a unique blend of technical expertise and business acumen, specializing in Business Analysis and Data Analytics. My experience spans from full-stack web development to systems administration, with a proven track record of applying technology solutions to real-world operational challenges.</p>
+                    
+                    <p>During my internship as an Area Manager at Amazon (Summer 2024), I applied operations management principles and data-driven decision-making in a fast-paced fulfillment environment. This experience reinforced my passion for bridging the gap between technical implementation and business strategy.</p>
+                    
+                    <p>My technical foundation includes database design and development, SQL data analysis, Linux systems administration, and web development using modern technologies. I'm particularly skilled at translating complex technical concepts into actionable business insights and collaborating with cross-functional teams to drive process improvements.</p>
+                    
+                    <p><strong>Career Goals:</strong> I'm seeking opportunities as a Business Analyst or Data Analyst where I can leverage my technical skills and operational experience to drive strategic decision-making and organizational efficiency. I'm also building expertise in Systems Administration and IT Support to diversify my skill set.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2>Skills & Competencies</h2>
+            <p class="section-subtitle">A comprehensive skill set spanning business analysis, data analytics, and technical implementation</p>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Business Analysis</h3>
+                    <ul>
+                        <li>Requirements Gathering & Documentation</li>
+                        <li>Process Improvement & Optimization</li>
+                        <li>Stakeholder Communication</li>
+                        <li>Operations Management</li>
+                        <li>Business Consulting</li>
+                        <li>Requirements Traceability Matrix (RTM)</li>
+                        <li>Use Case & Sequence Diagrams</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Data Analysis</h3>
+                    <ul>
+                        <li>SQL (Advanced Queries & Optimization)</li>
+                        <li>Microsoft Excel (Advanced Analytics)</li>
+                        <li>Data Modeling & Visualization</li>
+                        <li>Business Intelligence</li>
+                        <li>Database Design (ERD)</li>
+                        <li>Statistical Analysis</li>
+                        <li>Performance Metrics & KPIs</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Web Development</h3>
+                    <ul>
+                        <li>HTML5, CSS3, JavaScript</li>
+                        <li>WordPress Development</li>
+                        <li>Database Integration</li>
+                        <li>Payment Systems Integration</li>
+                        <li>User Experience (UX) Design</li>
+                        <li>Responsive Design</li>
+                        <li>Plugin Development (Amelia)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Systems & Infrastructure</h3>
+                    <ul>
+                        <li>Linux Administration</li>
+                        <li>Virtual Environments (VirtualBox)</li>
+                        <li>Database Management Systems</li>
+                        <li>System Architecture Design</li>
+                        <li>Microsoft Access</li>
+                        <li>Network Configuration</li>
+                        <li>IT Support & Troubleshooting</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Project Management</h3>
+                    <ul>
+                        <li>Agile Methodologies</li>
+                        <li>Cross-functional Collaboration</li>
+                        <li>Documentation & Reporting</li>
+                        <li>Timeline & Resource Planning</li>
+                        <li>Risk Assessment</li>
+                        <li>Change Management</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Leadership & Soft Skills</h3>
+                    <ul>
+                        <li>Customer Obsession</li>
+                        <li>Ownership & Accountability</li>
+                        <li>Invent & Simplify</li>
+                        <li>Team Leadership</li>
+                        <li>Problem Solving</li>
+                        <li>Critical Thinking</li>
+                        <li>Effective Communication</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <p class="section-subtitle">Real-world applications demonstrating technical expertise and business impact</p>
+            <div class="projects-grid">
+                <!-- Amazon Project -->
+                <div class="project-card">
+                    <div class="project-img">🏭</div>
+                    <div class="project-content">
+                        <h3>Amazon Operations Management</h3>
+                        <p><strong>Area Manager Intern | Summer 2024</strong></p>
+                        <p>Applied operations management principles and psychological rule metrics in a live fulfillment center environment. Implemented Amazon's Leadership Principles (Customer Obsession, Ownership, Invent & Simplify, Deliver Results) to optimize workflow efficiency and team performance.</p>
+                        <p><strong>Key Achievements:</strong></p>
+                        <ul>
+                            <li>Analyzed operational data to identify process bottlenecks</li>
+                            <li>Led cross-functional teams to achieve daily throughput goals</li>
+                            <li>Applied MGMT 401 concepts to real-world supply chain challenges</li>
+                            <li>Improved associate engagement through data-driven coaching</li>
+                        </ul>
+                        <div class="project-tags">
+                            <span class="tag">Operations Management</span>
+                            <span class="tag">Data Analysis</span>
+                            <span class="tag">Leadership</span>
+                            <span class="tag">Process Optimization</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WordPress Project -->
+                <div class="project-card">
+                    <div class="project-img">🌐</div>
+                    <div class="project-content">
+                        <h3>Dream Team P4L - Full-Stack Development</h3>
+                        <p><strong>Lead Developer | CIS 420</strong></p>
+                        <p>Designed and implemented comprehensive event management and customer engagement systems for a nonprofit organization using WordPress.</p>
+                        <p><strong>Features Developed:</strong></p>
+                        <ul>
+                            <li>Event Calendar System with dynamic scheduling</li>
+                            <li>Event Sign-Up & Waiting List Management</li>
+                            <li>Customer Appointment Booking System</li>
+                            <li>Customer Dashboard/Panel (Amelia integration)</li>
+                            <li>Secure Payment Processing Integration</li>
+                        </ul>
+                        <p><strong>Live Site:</strong> <a href="https://dreamteamp4l.org/" target="_blank">dreamteamp4l.org</a></p>
+                        <div class="project-tags">
+                            <span class="tag">WordPress</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">Database Design</span>
+                            <span class="tag">Payment Integration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database Project -->
+                <div class="project-card">
+                    <div class="project-img">🗄️</div>
+                    <div class="project-content">
+                        <h3>Enterprise Database Design & Implementation</h3>
+                        <p><strong>Database Architect | CIS 320-420</strong></p>
+                        <p>Comprehensive database system design from requirements analysis through full implementation, demonstrating mastery of systems development lifecycle.</p>
+                        <p><strong>Deliverables:</strong></p>
+                        <ul>
+                            <li>Entity-Relationship Diagrams (ERD)</li>
+                            <li>Use Case & Sequence Diagrams</li>
+                            <li>Class Diagrams & Object Models</li>
+                            <li>Requirements Traceability Matrix (Excel)</li>
+                            <li>System Prototypes & User Interface Mockups</li>
+                            <li>Fully Normalized Database Schema</li>
+                        </ul>
+                        <div class="project-tags">
+                            <span class="tag">Database Design</span>
+                            <span class="tag">UML</span>
+                            <span class="tag">Systems Analysis</span>
+                            <span class="tag">Requirements Engineering</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Consulting Project -->
+                <div class="project-card">
+                    <div class="project-img">💼</div>
+                    <div class="project-content">
+                        <h3>Business Consulting - Process Optimization</h3>
+                        <p><strong>Consultant | CIS 495</strong></p>
+                        <p>Conducted comprehensive business analysis for Ben Huffman's organization, identifying operational inefficiencies and recommending technology-driven solutions to improve revenue and operational efficiency.</p>
+                        <p><strong>Methodology:</strong></p>
+                        <ul>
+                            <li>Stakeholder interviews & needs assessment</li>
+                            <li>Current-state process mapping</li>
+                            <li>Gap analysis & opportunity identification</li>
+                            <li>ROI-based recommendations</li>
+                            <li>Implementation roadmap development</li>
+                        </ul>
+                        <div class="project-tags">
+                            <span class="tag">Business Analysis</span>
+                            <span class="tag">Consulting</span>
+                            <span class="tag">Process Improvement</span>
+                            <span class="tag">Client Management</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SQL Project -->
+                <div class="project-card">
+                    <div class="project-img">📊</div>
+                    <div class="project-content">
+                        <h3>SQL Data Analysis Portfolio</h3>
+                        <p><strong>Data Analyst | CIS 310</strong></p>
+                        <p>Collection of advanced SQL projects demonstrating query optimization, data manipulation, and business intelligence capabilities.</p>
+                        <p><strong>Project Highlights:</strong></p>
+                        <ul>
+                            <li>Complex multi-table JOIN operations</li>
+                            <li>Subqueries & CTEs for data aggregation</li>
+                            <li>Stored procedures & functions</li>
+                            <li>Query performance optimization</li>
+                            <li>Business reporting & analytics</li>
+                        </ul>
+                        <div class="project-tags">
+                            <span class="tag">SQL</span>
+                            <span class="tag">Data Analysis</span>
+                            <span class="tag">Query Optimization</span>
+                            <span class="tag">Reporting</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Linux Project -->
+                <div class="project-card">
+                    <div class="project-img">🐧</div>
+                    <div class="project-content">
+                        <h3>Linux Systems Administration Labs</h3>
+                        <p><strong>Systems Administrator | CIS 481</strong></p>
+                        <p>Hands-on labs demonstrating proficiency in Linux system administration, networking, and security using VirtualBox and Labtainers virtual environment.</p>
+                        <p><strong>Core Competencies:</strong></p>
+                        <ul>
+                            <li>Linux command-line interface mastery</li>
+                            <li>System configuration & management</li>
+                            <li>Network administration & troubleshooting</li>
+                            <li>Security hardening & access control</li>
+                            <li>Shell scripting & automation</li>
+                        </ul>
+                        <div class="project-tags">
+                            <span class="tag">Linux</span>
+                            <span class="tag">Systems Administration</span>
+                            <span class="tag">Networking</span>
+                            <span class="tag">Security</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container">
+            <h2>Experience & Education</h2>
+            <p class="section-subtitle">Building expertise through hands-on experience and rigorous coursework</p>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>Area Manager Intern</h3>
+                    <p class="date">Amazon | Summer 2024</p>
+                    <ul>
+                        <li>Managed daily operations in a high-volume fulfillment center, overseeing associate teams to achieve productivity and quality targets</li>
+                        <li>Applied Amazon Leadership Principles (Customer Obsession, Ownership, Invent & Simplify, Deliver Results) to drive operational excellence</li>
+                        <li>Utilized data analytics and performance metrics to identify process improvements and optimize workflow efficiency</li>
+                        <li>Implemented psychological rule metrics and operations management concepts from MGMT 401 coursework in real-world scenarios</li>
+                        <li>Collaborated with cross-functional teams including Safety, HR, and IT to resolve operational challenges</li>
+                        <li>Led daily standup meetings and coached associates on performance improvement strategies</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Relevant Coursework</h3>
+                    <p class="date">Information Systems Program</p>
+                    <ul>
+                        <li><strong>CIS 495 - Consulting & Case Studies:</strong> Business consulting, client engagement, process optimization, case study analysis</li>
+                        <li><strong>CIS 481 - Linux Systems Administration:</strong> Linux CLI, system configuration, networking, security, virtual environments</li>
+                        <li><strong>CIS 420 - Advanced Database Development:</strong> WordPress development, database integration, full-stack web applications</li>
+                        <li><strong>CIS 320 - Systems Analysis & Design:</strong> Requirements engineering, UML diagrams, system architecture, prototyping</li>
+                        <li><strong>CIS 310 - Database Management:</strong> Advanced SQL, query optimization, database design, data modeling</li>
+                        <li><strong>CIS 199 & 150 - Programming Foundations:</strong> HTML, CSS, JavaScript, Microsoft Access, Excel analytics</li>
+                        <li><strong>MGMT 401 - Operations Management:</strong> Supply chain optimization, process improvement, quality management, performance metrics</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Academic Projects</h3>
+                    <p class="date">Key Highlights</p>
+                    <ul>
+                        <li><strong>Dream Team P4L Development:</strong> Lead developer for nonprofit organization's WordPress site with advanced event management and payment integration</li>
+                        <li><strong>Ben Huffman Business Consulting:</strong> Conducted comprehensive business analysis and delivered actionable recommendations for operational improvement</li>
+                        <li><strong>Enterprise Database Design:</strong> Complete SDLC implementation including ERD, use case diagrams, sequence diagrams, class diagrams, and RTM</li>
+                        <li><strong>SQL Analytics Portfolio:</strong> Advanced data analysis projects demonstrating complex queries, optimization, and business intelligence</li>
+                        <li><strong>Linux Administration Labs:</strong> Hands-on experience with system administration, networking, and security in virtual environments</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Let's Connect</h2>
+            <p class="section-subtitle">I'm actively seeking opportunities in Business Analysis and Data Analytics</p>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3>📧 Email</h3>
+                    <p><a href="mailto:your.email@example.com">your.email@example.com</a></p>
+                </div>
+                <div class="contact-card">
+                    <h3>💼 LinkedIn</h3>
+                    <p><a href="https://www.linkedin.com/in/ozine-byamungu-39364b25a" target="_blank">Ozine Byamungu</a></p>
+                </div>
+                <div class="contact-card">
+                    <h3>📄 Resume</h3>
+                    <p><a href="#" download>Download PDF</a></p>
+                </div>
+                <div class="contact-card">
+                    <h3>🌐 GitHub</h3>
+                    <p><a href="#" target="_blank">View Repositories</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Ozine Byamungu. All rights reserved.</p>
+        <p>Designed & Developed with HTML, CSS, and JavaScript</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',

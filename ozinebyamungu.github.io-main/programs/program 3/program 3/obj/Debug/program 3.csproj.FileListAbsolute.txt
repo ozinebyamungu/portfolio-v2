@@ -1,0 +1,10 @@
+J:\programs\program 3\program 3\bin\Debug\program 3.exe.config
+J:\programs\program 3\program 3\bin\Debug\program 3.exe
+J:\programs\program 3\program 3\bin\Debug\program 3.pdb
+J:\programs\program 3\program 3\obj\Debug\program 3.csproj.AssemblyReference.cache
+J:\programs\program 3\program 3\obj\Debug\program_3.Form1.resources
+J:\programs\program 3\program 3\obj\Debug\program_3.Properties.Resources.resources
+J:\programs\program 3\program 3\obj\Debug\program 3.csproj.GenerateResource.cache
+J:\programs\program 3\program 3\obj\Debug\program 3.csproj.CoreCompileInputs.cache
+J:\programs\program 3\program 3\obj\Debug\program 3.exe
+J:\programs\program 3\program 3\obj\Debug\program 3.pdb

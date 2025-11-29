@@ -1,0 +1,7 @@
+J:\programs\part of the exam 3\part of the exam 3\bin\Debug\part of the exam 3.exe.config
+J:\programs\part of the exam 3\part of the exam 3\bin\Debug\part of the exam 3.exe
+J:\programs\part of the exam 3\part of the exam 3\bin\Debug\part of the exam 3.pdb
+J:\programs\part of the exam 3\part of the exam 3\obj\Debug\part of the exam 3.csproj.AssemblyReference.cache
+J:\programs\part of the exam 3\part of the exam 3\obj\Debug\part of the exam 3.csproj.CoreCompileInputs.cache
+J:\programs\part of the exam 3\part of the exam 3\obj\Debug\part of the exam 3.exe
+J:\programs\part of the exam 3\part of the exam 3\obj\Debug\part of the exam 3.pdb

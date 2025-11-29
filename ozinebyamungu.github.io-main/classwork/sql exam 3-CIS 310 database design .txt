@@ -1,0 +1,40 @@
+-- a. Write the full set of create table statements for the Mini Database.
+CREATE TABLE Customer (
+    CustomerID INT PRIMARY KEY,
+    CustomerName VARCHAR(100),
+    CustomerDOB DATE
+);
+
+CREATE TABLE Agent (
+    AgentID INT PRIMARY KEY,
+    AgentName VARCHAR(100)
+);
+
+CREATE TABLE Assignment (
+    CustomerID INT,
+    AgentID INT,
+    AssignmentDate DATE,
+    YearlyCost DECIMAL(10, 2),
+    FOREIGN KEY (CustomerID) REFERENCES Customer(CustomerID),
+    FOREIGN KEY (AgentID) REFERENCES Agent(AgentID)
+);
+
+-- b. Write insert statements to populate 1 record in each of the 3 tables.
+INSERT INTO Customer (CustomerID, CustomerName, CustomerDOB) 
+VALUES (1, 'John Doe', '1990-05-15');
+
+INSERT INTO Agent (AgentID, AgentName) 
+VALUES (1, 'Jane Smith');
+
+INSERT INTO Assignment (CustomerID, AgentID, AssignmentDate, YearlyCost) 
+VALUES (1, 1, '2024-01-01', 1500.00);
+
+-- c. Show/output each of the tables in full.
+SELECT * FROM Customer;
+SELECT * FROM Agent;
+SELECT * FROM Assignment;
+
+-- d. Write the full set of table deletion statements for Mini DB.
+DROP TABLE IF EXISTS Assignment;
+DROP TABLE IF EXISTS Agent;
+DROP TABLE IF EXISTS Customer;

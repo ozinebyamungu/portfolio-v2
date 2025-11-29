@@ -1,0 +1,8 @@
+J:\Labs\Lab1\Lab1\bin\Debug\Lab1.exe.config
+J:\Labs\Lab1\Lab1\bin\Debug\Lab1.exe
+J:\Labs\Lab1\Lab1\bin\Debug\Lab1.pdb
+J:\Labs\Lab1\Lab1\obj\Debug\Lab1.csproj.AssemblyReference.cache
+J:\Labs\Lab1\Lab1\obj\Debug\Lab1.csproj.SuggestedBindingRedirects.cache
+J:\Labs\Lab1\Lab1\obj\Debug\Lab1.csproj.CoreCompileInputs.cache
+J:\Labs\Lab1\Lab1\obj\Debug\Lab1.exe
+J:\Labs\Lab1\Lab1\obj\Debug\Lab1.pdb

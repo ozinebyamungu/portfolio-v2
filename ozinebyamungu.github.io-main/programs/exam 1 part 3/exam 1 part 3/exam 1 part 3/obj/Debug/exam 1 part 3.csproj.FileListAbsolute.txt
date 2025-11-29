@@ -1,0 +1,7 @@
+J:\programs\exam 1 part 3\exam 1 part 3\bin\Debug\exam 1 part 3.exe.config
+J:\programs\exam 1 part 3\exam 1 part 3\bin\Debug\exam 1 part 3.exe
+J:\programs\exam 1 part 3\exam 1 part 3\bin\Debug\exam 1 part 3.pdb
+J:\programs\exam 1 part 3\exam 1 part 3\obj\Debug\exam 1 part 3.csproj.AssemblyReference.cache
+J:\programs\exam 1 part 3\exam 1 part 3\obj\Debug\exam 1 part 3.csproj.CoreCompileInputs.cache
+J:\programs\exam 1 part 3\exam 1 part 3\obj\Debug\exam 1 part 3.exe
+J:\programs\exam 1 part 3\exam 1 part 3\obj\Debug\exam 1 part 3.pdb

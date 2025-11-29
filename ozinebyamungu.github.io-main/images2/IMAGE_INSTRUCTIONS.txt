@@ -1,0 +1,17 @@
+INSTRUCTIONS FOR ADDING YOUR i3 IMAGES:
+
+Please save the three screenshots you shared in the chat with these exact filenames:
+
+1. use-case-diagram.png
+   - This is the Pet Adoption System Use Case Diagram showing Staff Member, Public User, and System actors
+
+2. traceability-matrix.png
+   - This is the Pets4Life traceability matrix showing UC13-UC19 mapped to R1-R10
+
+3. event-registration-prototype.png
+   - This is the Product Prototype showing the Pet Vaccination Drive registration form
+
+Save all three files in this images2 folder, and they will automatically appear in your book modals!
+
+The system has fallback placeholders if images aren't found yet.
+
